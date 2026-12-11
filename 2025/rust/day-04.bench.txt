@@ -1,0 +1,45 @@
+day_04_bench  fastest       │ slowest       │ median        │ mean          │ samples │ iters
+├─ part1a     2.506 ms      │ 3.629 ms      │ 2.585 ms      │ 2.639 ms      │ 100     │ 100
+├─ part1b     215.4 µs      │ 291.7 µs      │ 218.8 µs      │ 221.6 µs      │ 100     │ 100
+╰─ part1c     177.8 µs      │ 220.5 µs      │ 193.1 µs      │ 193.4 µs      │ 100     │ 100
+
+day_04_bench  fastest       │ slowest       │ median        │ mean          │ samples │ iters
+├─ part1a     2.498 ms      │ 3.052 ms      │ 2.554 ms      │ 2.567 ms      │ 100     │ 100
+├─ part1b     220.2 µs      │ 284.4 µs      │ 223.3 µs      │ 226.2 µs      │ 100     │ 100
+╰─ part1c     190.2 µs      │ 223.7 µs      │ 196.8 µs      │ 197.6 µs      │ 100     │ 100
+
+day_04_bench  fastest       │ slowest       │ median        │ mean          │ samples │ iters
+├─ part2a     41.41 ms      │ 157.5 ms      │ 42.33 ms      │ 44.58 ms      │ 100     │ 100
+├─ part2b     216.8 µs      │ 263.4 µs      │ 219.2 µs      │ 222.3 µs      │ 100     │ 100
+╰─ part2c     28.93 ms      │ 37.01 ms      │ 29.7 ms       │ 29.92 ms      │ 100     │ 100
+
+day_04_bench  fastest       │ slowest       │ median        │ mean          │ samples │ iters
+├─ part2a     41.66 ms      │ 114.8 ms      │ 43.01 ms      │ 44.44 ms      │ 100     │ 100
+├─ part2b     29.01 ms      │ 35.14 ms      │ 29.75 ms      │ 30.05 ms      │ 100     │ 100
+╰─ part2c     28.76 ms      │ 35.1 ms       │ 29.53 ms      │ 29.78 ms      │ 100     │ 100
+
+day_04_bench  fastest       │ slowest       │ median        │ mean          │ samples │ iters
+├─ part2a     41.42 ms      │ 47.69 ms      │ 42.55 ms      │ 42.78 ms      │ 100     │ 100
+├─ part2b     28.65 ms      │ 148.5 ms      │ 29.48 ms      │ 32.11 ms      │ 100     │ 100
+╰─ part2c     43.04 ms      │ 47.63 ms      │ 44.13 ms      │ 44.23 ms      │ 100     │ 100
+
+day_04_bench  fastest       │ slowest       │ median        │ mean          │ samples │ iters
+├─ part2a     41.52 ms      │ 162.5 ms      │ 42.9 ms       │ 45.37 ms      │ 100     │ 100
+├─ part2b     28.94 ms      │ 182.2 ms      │ 29.51 ms      │ 32.12 ms      │ 100     │ 100
+╰─ part2c     42.83 ms      │ 48.09 ms      │ 44.39 ms      │ 44.77 ms      │ 100     │ 100
+
+day_04_bench  fastest       │ slowest       │ median        │ mean          │ samples │ iters
+├─ part2a     42.16 ms      │ 225.9 ms      │ 44.55 ms      │ 47.2 ms       │ 100     │ 100
+├─ part2b     29.33 ms      │ 37.39 ms      │ 30.8 ms       │ 31.27 ms      │ 100     │ 100
+╰─ part2c     4.554 ms      │ 6.242 ms      │ 5.156 ms      │ 5.211 ms      │ 100     │ 100
+
+day_04_bench  fastest       │ slowest       │ median        │ mean          │ samples │ iters
+├─ part2a     41.43 ms      │ 112.1 ms      │ 42.55 ms      │ 44.17 ms      │ 100     │ 100
+├─ part2b     29.02 ms      │ 83.58 ms      │ 29.87 ms      │ 31.21 ms      │ 100     │ 100
+╰─ part2c     4.457 ms      │ 5.775 ms      │ 5.013 ms      │ 5.055 ms      │ 100     │ 100
+
+day_04_bench  fastest       │ slowest       │ median        │ mean          │ samples │ iters
+├─ part2a     42.09 ms      │ 47.44 ms      │ 43.09 ms      │ 43.19 ms      │ 100     │ 100
+├─ part2b     28.97 ms      │ 31.54 ms      │ 29.59 ms      │ 29.6 ms       │ 100     │ 100
+╰─ part2c     1.367 ms      │ 1.664 ms      │ 1.411 ms      │ 1.426 ms      │ 100     │ 100
+
